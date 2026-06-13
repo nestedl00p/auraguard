@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{863A303A-B6CE-4DED-86C6-AB3F810CFA7D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuraGuard.Api", "src\AuraGuard.Api\AuraGuard.Api.csproj", "{C9F964BB-BE18-4E49-9F13-D31B7FF6D687}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{000C0D0B-E70E-4F55-9E92-5DD3CD6C9923}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuraGuard.Tests", "tests\AuraGuard.Tests\AuraGuard.Tests.csproj", "{351A27E0-B163-4224-A482-8FAEC078175A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C9F964BB-BE18-4E49-9F13-D31B7FF6D687}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C9F964BB-BE18-4E49-9F13-D31B7FF6D687}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C9F964BB-BE18-4E49-9F13-D31B7FF6D687}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C9F964BB-BE18-4E49-9F13-D31B7FF6D687}.Release|Any CPU.Build.0 = Release|Any CPU
+		{351A27E0-B163-4224-A482-8FAEC078175A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{351A27E0-B163-4224-A482-8FAEC078175A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{351A27E0-B163-4224-A482-8FAEC078175A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{351A27E0-B163-4224-A482-8FAEC078175A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{C9F964BB-BE18-4E49-9F13-D31B7FF6D687} = {863A303A-B6CE-4DED-86C6-AB3F810CFA7D}
+		{351A27E0-B163-4224-A482-8FAEC078175A} = {000C0D0B-E70E-4F55-9E92-5DD3CD6C9923}
+	EndGlobalSection
+EndGlobal
